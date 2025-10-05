@@ -3,24 +3,7 @@
   <strong>Fullstack Developer • Spring Boot • React • Next.js</strong>
 </p>
 
----
 
-<p align="center">
-  <!-- Top badges -->
-  <a href="mailto:abdulllrhmanhelmy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
-  <a href="https://www.linkedin.com/in/abdulrhman-helmy">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://github.com/abdulrhman-helmy">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-  <img src="https://img.shields.io/github/followers/abdulrhman-helmy?style=for-the-badge&label=Followers" alt="followers" />
-  <img src="https://img.shields.io/github/repos/abdulrhman-helmy?style=for-the-badge&label=Public%20Repos" alt="repos" />
-</p>
-
----
 
 🎓 Final-year Computer Science student at Cairo University  
 💻 Fullstack Developer specializing in **Spring Boot**, **React**, and **Next.js**  
