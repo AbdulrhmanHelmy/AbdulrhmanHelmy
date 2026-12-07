@@ -1,66 +1,30 @@
-# 👋 Hi, I'm Abdulrhman Helmy  
-<p align="center">
-  <strong>Fullstack Developer • Spring Boot • React • Next.js</strong>
-</p>
+# Abdulrhman Ahmed Helmy
 
+**Software Engineer | Full-Stack Development & Applied AI**
 
+Cairo, Egypt · B.Sc. in Computer Science, Cairo University, 2026
 
-🎓 Final-year Computer Science student at Cairo University  
-💻 Fullstack Developer specializing in **Spring Boot**, **React**, and **Next.js**  
-🚀 Passionate about scalable systems, clean code, and continuous learning
+I build web applications, backend APIs, and applied AI systems. I use AI-assisted development tools to accelerate implementation, and I review, test, debug, and maintain the code they help produce. From July 5 to September 26, 2025, I trained in full-stack development with the MERN stack at Telecom Egypt (WE).
 
----
+## Selected work
 
-## 🛠️ Tech Stack
+- [Sonbola](https://github.com/AbdulrhmanHelmy/Sonbula) — Agricultural graduation project. I led a four-person team, trained the plant disease classifier, and built the retrieval-augmented generation pipeline. The project earned an Excellent grade.
+- [Spring Boot Ecommerce API](https://github.com/AbdulrhmanHelmy/SpringBootEcommerceAPI) — Java REST API with JWT authentication, catalog administration, carts, coupons, orders, and a test payment strategy.
+- [SecurePad](https://github.com/AbdulrhmanHelmy/securepad) — JavaFX editor for Windows with password-protected documents and encrypted recovery.
+- [PlantVillage ML](https://github.com/AbdulrhmanHelmy/plant-village-ml) — TensorFlow/Keras baseline experiments. The separate [ConvNeXt inference service](https://huggingface.co/spaces/abdulrhmanHelmy/plantvillage-disease-detectorr) runs on Hugging Face Spaces.
+- [MERN Ecommerce](https://github.com/AbdulrhmanHelmy/Ecommerce-Nodejs) — Express and MongoDB API paired with a [Next.js storefront and administration interface](https://github.com/AbdulrhmanHelmy/-Ecommerce-NextJS).
 
-### 🎨 Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,js,ts" height="36" alt="frontend" />
-</p>
+## Technical stack
 
-### ⚙️ Backend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,java" height="36" alt="backend" />
-</p>
+| Area | Tools |
+| --- | --- |
+| Languages | Java, JavaScript, TypeScript, Python |
+| Web | React, Next.js, Express, Spring Boot |
+| Data and APIs | MongoDB, Spring Data JPA, REST, OpenAPI |
+| Applied AI | PyTorch, TensorFlow/Keras, FastAPI, Docker, Hugging Face Spaces |
 
-### 🗄️ Databases
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="36" alt="databases" />
-  <img src="https://img.shields.io/badge/PLSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="28" alt="plsql" />
-</p>
+## Contact
 
-### 🛠️ Tools & Others
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker" height="36" alt="tools" />
-</p>
+Open to software engineering, full-stack, backend, Java/Spring Boot, and applied or generative AI engineering roles.
 
----
-
-## 🌐 Portfolio
-🔗 [Check out my Portfolio](#) *(coming soon...)*
-
----
-
-## 📫 Contact
-<p align="center">
-  <a href="mailto:abdulllrhmanhelmy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email" />
-  </a>
-  <a href="https://www.linkedin.com/in/abdulrhman-helmy">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://github.com/abdulrhman-helmy">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="github" />
-  </a>
-</p>
-
----
-
-<!-- Profile views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdulrhman-helmy&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
-</p>
-
----
-
-⭐️ *Feel free to explore my repositories and connect with me for collaboration or freelance opportunities!*
+[LinkedIn](https://www.linkedin.com/in/abdulrhman-helmy) · [Hugging Face](https://huggingface.co/abdulrhmanHelmy) · [Email](mailto:abdulllrhmanhelmy@gmail.com)
