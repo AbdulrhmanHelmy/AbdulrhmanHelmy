@@ -16,6 +16,8 @@ I build web applications, backend APIs, and applied AI systems. I use AI-assiste
 
 ## Technical stack
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-365E32?logo=springboot&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30363d?logo=nextdotjs&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-A53A2E?logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-155E9B?logo=docker&logoColor=white)
+
 | Area | Tools |
 | --- | --- |
 | Languages | Java, JavaScript, TypeScript, Python |
